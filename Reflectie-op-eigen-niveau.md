@@ -1,27 +1,19 @@
 # Reflectie
-Op deze pagina zal ik mijn reflectie aankaarten
+Op deze pagina ga ik vertellen welke vakken ik heb toegepast bij het maken van De meesterproef. Ik ga uitleggen wat het is wat ik in deze vakken heb geleerd en waarom ik bepaalde stof wel en niet heb toegepast.  
 
 ## Het project
+Het project van De meesterproef is het maken van een app als doelgroep kinderen van 6/7 jaar. Op de app moeten deze gebruikers op een gebruiksvriendelijke manier boeken kunnen zoeken. Het project is aangeboden door de OBA en functioneert als update of andere versie van de huidige OBA-junior website.
 
-## Chatbot
+## CSS to the resque
 
-## Samenwerken met klant
+## Real-time web
 
-## Samenwerken met partner
+## Human Centered Design
 
-## Conceptualiseren
+## Browser technologies
 
-## Wat heb ik geleerd? 
+## Progressive web-apps
 
-## Tops voor mezelf
-
-## Tips voor mezelf
-
-## Rubric
-
-- 
-- 
--
--
+## Web-app from Scratch
 
 ## Conclusie
