@@ -1,13 +1,10 @@
 # DeBrief
 
-# Week 1  :pencil2:
-
 ## Contactinformatie 
 Leonore Snoek: [l.snoek@amsterdam.nl](mailto:l.snoek@amsterdam.nl) <br>
 Fatma Genc: [f.genc@oba.nl](mailto:f.genc@oba.nl)
 
 ## OBA onderzoek naar kinder apps
-
 UI kinder apps: https://drive.google.com/file/d/11H6T_vKnFOgVEC2nZplQmlyZ0JFBWLhS/view  <br>
 Code voor kinderrechten: https://codevoorkinderrechten.nl/beginsel/zet-het-belang-van-het-kind-voorop-bij-het-ontwerp/
 
@@ -40,6 +37,7 @@ Als laatst willen we een kijkje nemen op de onderste etage waar de kinderafdelin
 De oplevering van deze week is een rond concept een design en een prototype, waarbij wij als front-enders vervolgens op kunnen door itereren. 
 
 ## Randvoorwaarden
+De randvoorwaarden van dit project is vooral het laten zien van een waterdicht prototype en de mogelijkheden als de OBA besluit om hier verder mee te gaan. We willen op zijn minst een user-experience laten zien waarin het kind boeken kan zoeken doormiddel van stem en geluid. 
 
 Over de randvoorwaarden van dit project hebben we nog niet gepraat deze week.  
 ## Gebruikers van het eindresultaat
@@ -47,14 +45,10 @@ Over de randvoorwaarden van dit project hebben we nog niet gepraat deze week.
 De gebruikers van dit eindresultaat zijn onze opdrachtgevers en heel misschien een aantal kinderen maar waarschijnlijk zullen we vanaf volgende week beginnen met het testen met kinderen.
 
 ## Relatie met andere projecten
-?
+Tot relatie in andere projecten is dit vrij nieuw natuurlijk hebben we al een mini-project gedaan voor de OBA waarin we al hebben gespeelt met hun API, daarnaast heb ik zelf een project gemaakt voor WAFS waar ik veel technieken uit heb kunnen halen zoals het live renderen van data maar ook functies schrijven voor de voice-to-text opties. Daarnaast hebben we veel dingen gedaan die we niet eerder hebben gedaan zoals; animaties, en illustreren. 
 
 ## Mindmaps / research
 Dit onderzoek is voorkomend uit desk-research. 
-
-Research Chatbots
-* Example 1
-* Example 2
 
 Moodboard Chatbots
 ![Chatbot-moodboard](https://github.com/TristanVarewijck/eindopdracht-minor/blob/main/public/assets/readme/research-chatbots-options-moodboard.png)
