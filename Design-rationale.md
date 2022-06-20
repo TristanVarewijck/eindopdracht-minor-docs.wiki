@@ -86,6 +86,25 @@ Hieronder staan de bevindingen die ik even wil uitlichten: <br>
 Hierboven zie je een moodboard die meerdere onderzoeks punten van hierboven aankaart (niet allemaal hoor) zoals; De primaire kleuren, De vele plaatjes, Grote mascottes, weinig text met grote iconen, de makkelijke UI met veel "1 klik interacties" en de vele elementen die uit de natuur komen.  
 
 
+## Probleem-definitie
+Het probleem die de OBA heeft is dat op dit moment de experience voor kinderen minimaal is, ze hebben een platform voor kinderen genaamd: [ObaJunior](https://www.obajunior.nl/), Het is alleen niet "echt" voor de kinderen maar eigenlijk meer voor de kinderen die met hun ouders achter de computer zitten. Oba wilt graag ObaJunior omtoveren zodat het leuk en gebruiksvriendelijk is voor de doelgroep kinderen van 6/7 jaar oud. 
+
+## Oplossing
+
+De oplossing die wij hebben is om een user-experience te ontwikkelen gebaseerd op stem en geluid dit vinden wij een goed idee, omdat uit research blijkt dat kinderen van 6/7 jaar oud amper kunnen schrijven maar ook dat lezen ook nog steeds minimaal is op deze leeftijd. 
+
+## Code-uitleg
+
+Hieronder zie je de belangrijkste stukken code uit het project: 
+
+```
+Hello world!
+
+```
+
+
+
+
 <!-- # Bezoek 1: De voorhoede
 
 Naast dat we naar de OBA zijn geweest hebben we in de eerste week ook een bezoekje gebracht aan de Voorhoede in Amsterdam. 
