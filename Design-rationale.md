@@ -1,4 +1,4 @@
-# DeBrief
+![image](https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Briefing.png)
 
 ## Contactinformatie 
 Leonore Snoek: [l.snoek@amsterdam.nl](mailto:l.snoek@amsterdam.nl) <br>
