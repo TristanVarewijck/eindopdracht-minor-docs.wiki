@@ -1,4 +1,5 @@
 ![image](https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Briefing.png)
+Tristan Varewijck | 500823988 | Meesterproef
 
 ## Contactinformatie 
 Leonore Snoek: [l.snoek@amsterdam.nl](mailto:l.snoek@amsterdam.nl) <br>
