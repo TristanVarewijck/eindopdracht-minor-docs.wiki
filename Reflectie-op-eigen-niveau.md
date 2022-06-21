@@ -68,18 +68,12 @@ const dataParser = (data) => {
       link: result.detailLink,
     };
   });
-  //   cleanedData.length <= 0 ? displayEmptyState() : hideEmptyState();
-  return cleanedData;
 };
 
-// CLEANING
 function addSpaces(authors) {
   const fixedSpacing = authors.replaceAll(",", ", ");
   return fixedSpacing;
 }
-
-module.exports = dataParser;
-
 ```
 
 ## Human Centered Design
