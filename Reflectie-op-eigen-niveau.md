@@ -83,6 +83,8 @@ Daarbij hebben we ook meerdere keren gestest met in totaal 6 kinderen dit was ha
 
 Als verbeterpunt zou ik zeggen dat we misschien meerdere user-scenarios hadden moeten uitschrijven maar door de drukte hebben we dit helaas over ons hoofd gezien. 
 
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/testing.jpeg" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="350"  />
+
 ## Browser technologies
 Het vak browser technologies is niet echt veel terugkomen bij de meesterproef we zijn er namelijk achtergekomen dat OBA gewoon Safari of Chrome gebruikt wat goed gesupporte browsers zijn ook weten we dat als oba een kinder platform maken zoals die van ons dat ze er waarschijnlijk een vaste desktop app van maken (net zoals de tablet bij de Macdonald). Naast dat browser technologies niet echt terug kwam in de meesterproef hebben we wel ervoor gezorgd dat er meerdere @supports zijn voor verschillende CSS properties die niet cross-browser zijn. Ook hebben we een library gebruikt voor het maken van Carroussels wanneer deze library uitvalt dan schakelt het over naar een flex-box slider waardoor je dus geen JS nodig hebt om nog steeds een caroussel gevoel te geven. 
 
@@ -153,8 +155,55 @@ document.querySelector("#chatbotbtn").addEventListener("click", () => {
 ```
 
 ## Progressive web-apps
+Het vak progressive-web-apps komt naar voren op de manier dat we server-side en client-side renderen we houden bepaalde functies voor de ene kant en de andere kant. Functies zoals die iets animeren draaien op de client omdat dit puur front-end is, maar functies die worden aangeroepen op een bepaalde "route" die draaien we op de server. Daarnaast hebben we ook een bescheiden server-worker die de styling cached en een offline pagina, zodat wanneer er geen internet is de gebruiker toch nog iets kan zien van de app. 
 
+Vooruit kijkend zouden we iets meer kunnen doen met de service-worker en daarmee een uitgebreide offline experience meegeven. 
 
+Hieronder zie je de service-worker die we hebben toegepast en zie je de mappen structuur zodat je een beeld krijgt hoe we bepaalde files apart houden van server en client. 
 
+File structure: 
+
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/file-structure.png" height="350"  />
+
+Service-worker: 
+```
+const staticCacheName = "site-static-v5";
+const assets = [
+  "/css/index.css",
+  "/html/offline.html"
+];
+
+self.addEventListener("install", (evt) => {
+  evt.waitUntil(
+    caches.open(staticCacheName).then((cache) => {
+      cache.addAll(assets);
+    })
+  );
+});
+self.addEventListener("activate", (evt) => {
+  evt.waitUntil(
+    caches.keys().then((keys) => {
+      return Promise.all(
+        keys
+          .filter((key) => key !== staticCacheName)
+          .map((key) => caches.delete(key))
+      );
+    })
+  );
+});
+
+self.addEventListener("fetch", (evt) => {
+  evt.respondWith(
+    caches.match(evt.request).then((cacheRes) => {
+      return (
+        cacheRes ||
+        fetch(evt.request)
+          .catch(() => caches.match("/html/offline.html"))
+      );
+    })
+  );
+});
+```
 
 ## Conclusie
+Mijn conclusie op de meesterproef is dat het een goede ervaring was en dat ik zeker heb geleerd dat de klant veel aandachts van je vereist dat was soms wel lastig. Wat ik jammer vond aan De meesterproef dat er veel dingen aan de zijkant bij kwamen kijken zoals de code en design reviews en dan ook nog elke week een uitje naar een stagebedrijf ik vind dit best vermoeiend aangezien ik gewoon wil coderen en iets vets wil maken. Daarnaast was de meesterproef erg leerzaam doordat je moet werken met een klant en je eigenlijk je keuzes baseert op hun feedback. Ook was de case leuker dan verwacht dus in het algemeen een goede ervaring!
