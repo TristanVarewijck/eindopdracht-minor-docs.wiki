@@ -84,6 +84,36 @@ Daarbij hebben we ook meerdere keren gestest met in totaal 6 kinderen dit was ha
 Als verbeterpunt zou ik zeggen dat we misschien meerdere user-scenarios hadden moeten uitschrijven maar door de drukte hebben we dit helaas over ons hoofd gezien. 
 
 ## Browser technologies
+Het vak browser technologies is niet echt veel terugkomen bij de meesterproef we zijn er namelijk achtergekomen dat OBA gewoon Safari of Chrome gebruikt wat goed gesupporte browsers zijn ook weten we dat als oba een kinder platform maken zoals die van ons dat ze er waarschijnlijk een vaste desktop app van maken (net zoals de tablet bij de Macdonald). Naast dat browser technologies niet echt terug kwam in de meesterproef hebben we wel ervoor gezorgd dat er meerdere @supports zijn voor verschillende CSS properties die niet cross-browser zijn. Ook hebben we een library gebruikt voor het maken van Carroussels wanneer deze library uitvalt dan schakelt het over naar een flex-box slider waardoor je dus geen JS nodig hebt om nog steeds een caroussel gevoel te geven. 
+
+Ook hebben we (bijna) alle animaties met CSS @keyframes gemaakt dit met de gedachte dat we alles zoveel mogelijk met CSS wilde doen zodat wanneer Javascript mocht uitvallen het er nog steeds aantrekkelijk uitziet voor de kids. 
+
+Hieronder zie je een klein voorbeeld van hoe we browser technologies hebben gebruikt. 
+
+```
+@supports not (display: grid) {
+  .grid-layout {
+    float: right;
+  }
+}
+
+@supports not (box-shadow: 0px 4px 18px rgba(169, 169, 169, 0.15)) {
+  .grid-layout section {
+    box-shadow: none;
+    border: solid 1px lightGray; 
+  }
+}
+
+// _noScript_ wanneer er geen javascript is verander de section dan in een flex-box slider. 
+
+<noscript>
+.caroussel{
+display: flex; 
+flex-wrap: no-wrap; 
+justify-content: space-evenly; 
+}
+</noscript>
+```
 
 ## Progressive web-apps
 
