@@ -92,19 +92,7 @@ Het probleem die de OBA heeft is dat op dit moment de experience voor kinderen m
 
 ## Oplossing
 
-De oplossing die wij hebben is om een user-experience te ontwikkelen gebaseerd op stem en geluid dit vinden wij een goed idee, omdat uit research blijkt dat kinderen van 6/7 jaar oud amper kunnen schrijven maar ook dat lezen ook nog steeds minimaal is op deze leeftijd. 
-
-## Code-uitleg
-
-Hieronder zie je de belangrijkste stukken code uit het project: 
-
-```
-Hello world!
-
-```
-
-
-
+De oplossing die wij hebben is om een user-experience te ontwikkelen gebaseerd op stem en geluid dit vinden wij een goed idee, omdat uit research blijkt dat kinderen van 6/7 jaar oud amper kunnen schrijven maar ook dat lezen ook nog steeds minimaal is op deze leeftijd.
 
 <!-- # Bezoek 1: De voorhoede
 
