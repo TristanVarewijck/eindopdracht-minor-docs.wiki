@@ -77,6 +77,11 @@ function addSpaces(authors) {
 ```
 
 ## Human Centered Design
+Het vak Human Centered Design hebben we veel toegepast niet in de zin dat het specifiek voor 1 persoon was, maar wel voor een hele specifieke doelgroep, namelijk kinderen van 6/7 jaar. We hebben daarom ook voordat we zijn begonnen met het concept bedenken flink onderzoek gedaan naar het gedrag van kinderen en hoe zij deze tijd met digitale technieken omgaan, ook hebben we op de markt gekeken naar wat er op dit moment voor kinderen is en hoe deze producten eruit zien en het belangrijkste waarom ze er zo uit zien. Na dit onderzoek zijn we pas echt begonnen met het onderwerpen van een concept. 
+
+Daarbij hebben we ook meerdere keren gestest met in totaal 6 kinderen dit was handig, omdat we bij de eerste test erachter kwamen dat het nog niet helemaal lekker werkte met de mascotte de kinderen kregen niet echt een band ermee maar bij de tweede test ging het eigenlijk al heel goed. Als we niet getest hadden dan zaten we nog steeds met een product dat misschien niet helemaal aansloot. 
+
+Als verbeterpunt zou ik zeggen dat we misschien meerdere user-scenarios hadden moeten uitschrijven maar door de drukte hebben we dit helaas over ons hoofd gezien. 
 
 ## Browser technologies
 
