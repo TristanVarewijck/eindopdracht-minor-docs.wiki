@@ -32,6 +32,55 @@ nav ul {
 ```
 
 ## Real-time web
+Het vak real-time web is bijna niet toegepast, maar dat komt puur omdat dit vak niet goed terug kwam in onze case we hebben namelijk geen multi-user experience en handelen ook geen data real-time dit doen we niet omdat dit niet nodig was om dit project succesvol te laten slagen. Daarnaast hebben we wel een goeie data management doordat we de data apart schoonmaken in modules en weer terug sturen als de data opgeschoont is. Hiermee bedoel ik dat lege tabellen zijn opgevuld en dat de data die we niet nodig hebben eruit wordt gefiltered. 
+
+Hieronder zie je dat we eerst de keys pakken die we gaan gebruiken en dat de functie ervoor zorgt dat als een key niet bestaat in een data tabel dat hij vervangen wordt door een ander teken dit doen we zodat er geen errors onstaan bij het ophalen, eigenlijk is de API een beetje slordig in elkaar gezet waardoor we dit moeten doen. 
+
+Als laatst returnen we een nieuw data object die nu opgeschoonde waardes vasthoudt. 
+
+```
+const dataParser = (data) => {
+  const cleanedData = data.map((result) => {
+    const myKeys = [
+      "summaries",
+      "year",
+      "titles",
+      "authors",
+      "id",
+      "coverimages",
+      "genres",
+      "detailLink",
+    ];
+
+    // check if a key is absent or not
+    myKeys.forEach((key) => {
+      key in result ? result[key] : (result[key] = ["-"]);
+    });
+
+    return {
+      title: result.titles[0],
+      summary: result.summaries[0],
+      year: result.year,
+      img: result.coverimages[1],
+      id: result.id,
+      authors: addSpaces(result.authors.toString()),
+      genres: addSpaces(result.genres.toString()),
+      link: result.detailLink,
+    };
+  });
+  //   cleanedData.length <= 0 ? displayEmptyState() : hideEmptyState();
+  return cleanedData;
+};
+
+// CLEANING
+function addSpaces(authors) {
+  const fixedSpacing = authors.replaceAll(",", ", ");
+  return fixedSpacing;
+}
+
+module.exports = dataParser;
+
+```
 
 ## Human Centered Design
 
