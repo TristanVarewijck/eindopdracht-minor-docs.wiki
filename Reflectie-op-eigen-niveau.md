@@ -115,8 +115,46 @@ justify-content: space-evenly;
 </noscript>
 ```
 
+## Web-app from Scratch
+Het vak web-app from scratch is eigenlijk de basis van de applicatie alles wat we geleerd hebben uit dit vak is toegepast er is vanilla js html en css geschreven, Daarnaast is er gebruikt gemaakt van een externe API en een user-interface gebouwd op wens van de doelgroep en klant. Behalve dat het vak web-app- from scratch client-side gebaseerd is hebben wij onze routes / data management op de server draaien dit werkt beter en heeft een lagere workload voor de browser. Omdat als je alles client-side zou renderen dan kan de app zwaarder worden voor de browser daarnaast is het ook geen goeie use-case om dat op die manier te doen. 
+
+Dat we bepaalde onderdelen op de server hebben staan komt uit het van progressive web-apps wat ik in het volgende punt verder toe zal lichten.
+
+Hieronder zie je bijvoorbeeld een stukje vanilla client-side JavaScript het staat op de client, omdat dit echt een front-end functie is en niet echt afhankelijk van de route waarin het zich bevindt. 
+
+```
+window.addEventListener("load", (event) => {
+  setTimeout(function () {
+    var mascotte = document.querySelector(".mascotte");
+
+    if (mascotte.src === "http://localhost:3500/assets/images/Lion.png") {
+      var snurk = new Audio("/assets/audio/snurken.mp3");
+      snurk.play();
+      mascotte.src = "/assets/images/slaapleeuw.gif";
+      setTimeout(function () {
+        mascotte.src = "/assets/images/Lion.png";
+      }, 8000);
+    } else {
+    }
+  }, 10000);
+});
+
+document.querySelector("#chatbotbtn").addEventListener("click", () => {
+  document
+    .querySelector(".chatbot-container")
+    .classList.add("animation-containter");
+
+  document.querySelector("#chatbotbtn").classList.add("animate-mascotte");
+
+  setTimeout(function () {
+    window.location.href = "/search";
+  }, 2000);
+});
+```
+
 ## Progressive web-apps
 
-## Web-app from Scratch
+
+
 
 ## Conclusie
