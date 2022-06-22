@@ -168,13 +168,28 @@ Op Woensdag ben ik bezig geweest met het maken van Animaties met GSAP en hebben 
 Donderdag | Ben ik bezig geweest met het maken van de detailpagina eerst natuurlijk HTML en CSS en vervolgens de detailpagina op de server dynamische laten renderen. Dit hebben we gedaan door de detailpagina url het ID van een boek te geven wanneer je dan op een boek klikt dan wordt er op de detailpagina gezocht naar het boek waarop is geklikt. We zoeken dan op ID die op dat moment in URL staat. Hieronder zie je de Detailpagina en hoe dit op de server wordt geregeld. 
 
 **Detail pagina**: <br>
-
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/v2-detail.png" alt="drawing" width="500"/>
 
 **Detail pagina server-code**: <br>
 
 ```
-
+router.get("/boek/:id", async function (req, res, next) {
+  const { id } = req.params;
+  await axios({
+    method: "GET",
+    url: `${process.env.DATA_ID}${id}&authorization=${process.env.DATA_AUTH}&refine=true&output=json`,
+  })
+    .then((res) => dataParser(res.data.results))
+    .then((cleanData) => {
+      res.render("detail", { item: cleanData });
+    })
+    .catch((err) => {
+      console.log(err);
+    });
+});
 ```
+
+
 
 
 ## Sprint 4
