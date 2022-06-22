@@ -33,6 +33,8 @@ Woensdag | Ben ik bezig geweest met de eerste pagina van het concept we hebben e
 
 <img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/v1-overview.png" alt="drawing" height="500"/> <img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/v1-bot.png" alt="drawing" height="500"/>
 
+De eerste week was een kleine week maar toch hebben we best veel voor elkaar gekregen. volgende week willen we graag het eerste design laten zien en onze visie voor het project bespreken. Ook hebben we volgende week de de cursus over de Chatbot daar kijken we ook naar uit, omdat we vanaf dat moment echt kunnen beginnen met het bouwen van de chatbot. 
+
 
 
 ## Sprint 2
