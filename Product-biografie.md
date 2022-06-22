@@ -189,13 +189,59 @@ router.get("/boek/:id", async function (req, res, next) {
 });
 ```
 
-
-
-
 ## Sprint 4
 **Date**: Maandag 13 juni 2022 - vrijdag 17 juni 2022 <br>
 **Code**: [GitHub](https://github.com/TristanVarewijck/oba-junior-chatbot)
 
+In week 4 waren Muhammet en ik beide erg positief over het project we hadden het gevoel dat we echt wel iets hebben neergezet wat de OBA zou kunnen gebruiken en wat de kinderen leuk zouden vinden. We hebben deze week onder andere getest met kinderen en een prototype aan de werkgevers laten zien met een totaal concept (dus ook met de chatbot) 
+
+Maandag | had ik wat problemen met de API de data wilde niet meer verschijnen dus besloot dat eerst op te lossen voordat ik verder ging met andere taken, het bleek uiteindelijk te komen door een "CORS" issue, om dit op te lossen heb ik een extensie gedownload van Google waardoor het nu wel werkt (als je de extensie aan hebt staan)
+
+Na dit opgelost te hebben, hadden we nog een idee om een soort onboarding te maken (op advies van Mark) waar kinderen hun caracther kunnen kiezen waarmee ze de applicatie doorlopen. We hebben 3 caracthers uit gekozen en geanimeerd, Je kan nu dus een caracther kiezen en dit carachter is degene waar het kind tegen praat. Super leuk! 
+
+**De Carachters** <br>
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/caracthers.png" alt="drawing" />
+
+Ook heb ik vandaag de feedback van Mark verwerkt, hij zei namelijk dat het stem geluid te robot achtig is ik heb een kijkje genomen in de API van de voicsynthesis van JavaScript en je hebt dus een optie of stemmen te veranderen ik heb de stem nu veranderd naar een Belgische stem :) 
+
+Dinsdag | Was niet een heel productieve dag voor mij ik was namelijk ziek, wel heb ik nog wat research gedaan over localstorage, dit omdat als een kind een carachter had gekozen de carchter op andere pagina weer weg is. Dit is natuurlijk niet de bedoeling dus ben ik opzoek naar een oplossing, zodat de carachter opgeslagen blijft tot dat het kind een andere kiest. 
+
+Woensdag | was ik nog steeds wat ziekjes, maar ben ik wel naar de OBA gegaan voor het voortgangsgesprek met de werkgevers. We het prototype weer laten zien en Mark en Leonnore vonden het beide top ze moesten er beide ook om lachen maar wel op een positieve manier. We hebben wel nog wat feedback gekregen; Leonnore vond namelijk dat het wel leuk zou zijn als het carachter ook iets doen als er geen interactie mee is een soort "zero-state" eigenlijk. En Mark had nog feedback op de stem hij vind het toch nog te robot achtig dus hier moeten we zeker nog iets op verzinnen... 
+
+Op woensdag zijn we dus meteen aan de slag geweest met de "zero-state" we hebben bedacht dat als een kind erover heen hovered of clicked dat hij dat iets doet en als het kind te lang wacht hij dan bijvoorbeeld inslaap valt. Hieronder zie je een voorbeeld van als hij in slaap valt:
+
+**Chatbot default state** <br>
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Leeuw-wakker.png" alt="drawing" width="500"/>
+
+
+**Chatbot aan het slapen** <br>
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Leeuw-slapen.png" alt="drawing" width="500"/>
+
+Donderdag | Wilde we eigenlijk het product af hebben zodat we vrijdag nog tijd hadden voor de puntjes op de "i", er moesten nog een aantal dingen gebeuren in de code het zag er nog best rommelig uit dus dit heb ik opgeschoont, ook moesten er nog een aantal animaties gemaakt worden op de carachters dus hebben we een stapje gedaan naar Illustrator en gifjes gemaakt. Ook moest er een oplossing komen voor het stemgeluid dus hebben we iemand op Fiver ingehuurd die voor ons stemmetjes kan inspreken dit was super nice en ook best grappig. 
+
+Vrijdag | De applicatie is eigenlijk al zo goed als af hier, het was vandaag een kwestie van het echt afmaken: stemmetjes erin zetten, front-end tweaks, code tweaks en willen we nog een servie-worker erin zetten die een offline pagina laat zien wanneer er geen internet beschikbaar is. 
+
+
 ## Sprint 5
 **Date**:  Maandag 20 juni 2022 - vrijdag 24 juni 2022 <br>
 **Code**: [GitHub](https://github.com/TristanVarewijck/oba-junior-chatbot)
+
+In de laatste week van De meesterproef was het best relaxed de applicatie was zo goed als af en we moesten alleen nog de service-worker goed aan de praat krijgen want daar hebben we wat problemen mee. Ook moesten we de stemmetjes die we hebben aangeschaft van fiver er ook nog inzetten want daar waren we vorige week nog niet aan toe gekomen. 
+
+Daarnaast moest er nog super veel documentatie geschreven worden Muhammet en ik haddend dat namelijk een beetje uitgesteld tot nu daarom wilde we vorige week ook eigenlijk al helemaal klaar zijn zodat we daar deze week genoeg tijd voor hadden. 
+
+Maandag | Heb ik nog even geknoeid met de Service-Worker dit is nog niet helemaal gelukt op de manier hoe ik dit wilde maar ik heb wel besloten op te gaan beginnen met de documentatie, omdat dit ook een erg belangrijk deel is van dit vak, vandaag ben ik begonnen met de persoonlijke reflectie, daarnaast heb ik ook een presentatie gemaakt voor de introductie op Donderdag wanneer wij het prototype moeten laten zien. 
+
+**Presentatie slides** <br>
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Introduction.png" alt="drawing" width="500"/><img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Problem-solution.png" alt="drawing" width="500"/>
+
+<img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/The%20concept.png" alt="drawing" width="500"/><img src="https://github.com/TristanVarewijck/oba-junior-chatbot/blob/main/public/assets/readme/Prototype.png" alt="drawing" width="500"/>
+
+Dinsdag | Ben ik begonnen met de Design Rationale, echt veel meer werk dan ik dacht :( 
+
+Woensdag | Ik heb vandaag mijn Design Rationale afgekregen, Daarnaast hebben Muhammet en ik ook nog samen de applicatie nog even doorgelopen en kleine dingetje gefixed voor de presentatie voor morgen. Hoe we het morgen willen doen is eerst een korte introductie geven van wat we hebben gedaan, "probleem" -> "oplossing" & "het concept" en vervolgens het prototype laten zien en dat de opdrachtgever er zelf ook nog even mee kan spelen. 
+
+Donderdag | 
+
+Vrijdag | 
+
